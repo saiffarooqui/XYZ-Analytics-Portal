@@ -1,0 +1,45 @@
+:root {
+  --primary-blue: #004772;
+  --primary-teal: #18827D;
+  --bg-grey: #F2F1F2;
+  --sidebar-width: 240px;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--bg-grey);
+}
+
+.app-container {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.main-content {
+  flex: 1;
+  height: 100%;
+  background-color: var(--bg-grey);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    flex-direction: column;
+  }
+
+  .main-content {
+    padding: 10px;
+  }
+}
